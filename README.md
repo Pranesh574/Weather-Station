@@ -3,7 +3,7 @@
 A real-time temperature and humidity monitor built with **MicroPython** on the **ESP32**, featuring a live **SSD1306 OLED display** and an automated high-temperature LED alert.
 
 ## 🔗 Live Interactive Simulation
-👉 **[Run this project live on Wokwi](<PASTE-YOUR-WOKWI-LINK-HERE>)**
+👉 **[Run this project live on Wokwi](https://wokwi.com/projects/482744093988484097)**
 
 ## ⚙️ Hardware & Wiring
 * **Board:** ESP32 DevKit V1 (MicroPython)
